@@ -16,8 +16,8 @@ Servo servoX; // Servo untuk gerakan kanan-kiri (horizontal)
 Servo servoY; // Servo untuk gerakan atas-bawah (vertikal)
 
 // Konfigurasi WiFi
-const char* ssid = "Absolute Solver";
-const char* password = "CynIsTheCutestBotEver3";
+const char* ssid = "Absolute Cynema";
+const char* password = "Yawn3333333";
 
 // Inisialisasi Web Server
 WebServer server(80);
